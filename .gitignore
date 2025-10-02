@@ -1,0 +1,10 @@
+# Eclipse build & settings
+bin/
+*.class
+*.log
+*.settings/
+.project
+
+# OS specific (optional)
+.DS_Store
+Thumbs.db
